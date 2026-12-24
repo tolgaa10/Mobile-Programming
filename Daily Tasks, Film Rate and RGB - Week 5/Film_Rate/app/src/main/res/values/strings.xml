@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Film_Rate</string>
+    <string-array name="film_listesi">
+        <item>Interstellar</item>
+        <item>Inception</item>
+        <item>Matrix</item>
+        <item>iron man</item>
+    </string-array>
+</resources>

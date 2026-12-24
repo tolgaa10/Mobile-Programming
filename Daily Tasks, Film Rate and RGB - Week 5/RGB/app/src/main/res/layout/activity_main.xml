@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="15dp">
+
+    <!-- Red -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        android:text="Red"
+        android:gravity="center"
+        android:textSize="14sp" />
+
+    <SeekBar
+        android:id="@+id/seekRed"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:max="255"
+        android:progress="128"
+        android:progressTint="#FFC107"
+        android:thumbTint="#888888" />
+
+    <!-- Green -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        android:text="Green"
+        android:gravity="center"
+        android:textSize="14sp" />
+
+    <SeekBar
+        android:id="@+id/seekGreen"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:max="255"
+        android:progress="200"
+        android:progressTint="#FFC107"
+        android:thumbTint="#888888" />
+
+    <!-- Blue -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="25dp"
+        android:text="Blue"
+        android:gravity="center"
+        android:textSize="14sp" />
+
+    <SeekBar
+        android:id="@+id/seekBlue"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:max="255"
+        android:progress="150"
+        android:progressTint="#FFC107"
+        android:thumbTint="#888888" />
+
+    <!-- Renk Gösterme Alanı -->
+    <View
+        android:id="@+id/colorView"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="#80C896" />
+
+</LinearLayout>

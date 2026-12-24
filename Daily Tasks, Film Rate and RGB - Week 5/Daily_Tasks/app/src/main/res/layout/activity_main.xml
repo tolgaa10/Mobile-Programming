@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:background="#FFFFFF">
+
+<!-- Üst Başlık -->
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="45dp"
+    android:text="Günlük Görevler"
+    android:textColor="#FFFFFF"
+    android:textSize="18sp"
+    android:textStyle="bold"
+    android:gravity="center_vertical"
+    android:paddingStart="10dp"
+    android:background="#008577" />
+
+<!-- Görevler -->
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <CheckBox
+        android:id="@+id/cbKitap"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Kitap oku" />
+
+    <CheckBox
+        android:id="@+id/cbSpor"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Spor yap" />
+
+    <CheckBox
+        android:id="@+id/cbOdev"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Ödev yap" />
+
+    <CheckBox
+        android:id="@+id/cbSu"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Su iç (2 L)" />
+
+    <CheckBox
+        android:id="@+id/cbUyku"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Erken uyu" />
+
+    <!-- Yatay ProgressBar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="12dp"
+        android:max="5"
+        android:progress="3"
+        android:progressTint="#008577"
+        android:progressBackgroundTint="#DDDDDD"
+        android:layout_marginTop="15dp" />
+
+    <!-- Görev Sayısı -->
+    <TextView
+        android:id="@+id/tvDurum"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="3 / 5 görev · %60"
+        android:textColor="#008577"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:gravity="center" />
+
+    <!-- Sıfırla Butonu -->
+    <Button
+        android:id="@+id/btnSifirla"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:text="Sıfırla"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#008577" />
+
+</LinearLayout>
+
+</LinearLayout>
