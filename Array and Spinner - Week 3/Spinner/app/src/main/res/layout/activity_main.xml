@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp"
+        android:id="@+id/main">
+
+        <!-- İl Seçimi Etiketi -->
+        <TextView
+            android:id="@+id/lblIl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="İl Seçiniz:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- İl Seçici Spinner -->
+        <Spinner
+            android:id="@+id/spinnerIl"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/btn_dropdown"
+            app:layout_constraintTop_toBottomOf="@id/lblIl"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- İlçe Seçimi Etiketi -->
+        <TextView
+            android:id="@+id/lblIlce"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="İlçe Seçiniz:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerIl"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- İlçe Seçici Spinner -->
+        <Spinner
+            android:id="@+id/spinnerIlce"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/btn_dropdown"
+            app:layout_constraintTop_toBottomOf="@id/lblIlce"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Göster Butonu -->
+        <Button
+            android:id="@+id/btnGoster"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:padding="16dp"
+            android:text="Göster"
+            android:textSize="18sp"
+            app:layout_constraintTop_toBottomOf="@id/spinnerIlce"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Seçilen İl Çıktısı -->
+        <TextView
+            android:id="@+id/txtSecilenIl"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:padding="12dp"
+            android:text="Seçilen İl: "
+            android:textSize="18sp"
+            app:layout_constraintTop_toBottomOf="@id/btnGoster"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Seçilen İlçe Çıktısı -->
+        <TextView
+            android:id="@+id/txtSecilenIlce"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:text="Seçilen İlçe: "
+            android:textSize="18sp"
+            app:layout_constraintTop_toBottomOf="@id/txtSecilenIl"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>

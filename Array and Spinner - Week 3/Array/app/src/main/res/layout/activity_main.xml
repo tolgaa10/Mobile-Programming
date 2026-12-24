@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="24dp"
+            android:id="@+id/main">>
+
+            <!-- İşlemi başlatan Buton -->
+            <Button
+                android:id="@+id/btnHesapla"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Hesapla ve Göster"
+                android:textSize="18sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Dizinin Kendisi -->
+            <TextView
+                android:id="@+id/txtDizi"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Dizinin kendisi: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/btnHesapla"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="32dp"/>
+
+            <!-- En Büyük Değer -->
+            <TextView
+                android:id="@+id/txtEnBuyuk"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="En Büyük: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtDizi"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+
+            <!-- En Küçük Değer -->
+            <TextView
+                android:id="@+id/txtEnKucuk"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="En Küçük: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtEnBuyuk"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Ortalama -->
+            <TextView
+                android:id="@+id/txtOrtalama"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Ortalama: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtEnKucuk"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Tek Elemanlar -->
+            <TextView
+                android:id="@+id/txtTekler"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Tek Elemanlar: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtOrtalama"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Çift Elemanlar -->
+            <TextView
+                android:id="@+id/txtCiftler"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Çift Elemanlar: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtTekler"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtToplam"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:padding="12dp"
+                android:text="Dizi oplamı: "
+                android:textSize="18sp"
+                app:layout_constraintTop_toBottomOf="@id/txtCiftler"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginTop="16dp"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
